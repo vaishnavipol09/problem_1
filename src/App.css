@@ -1,38 +1,70 @@
-.App {
+.calc-container {
+  width: 380px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  box-shadow: 8px 8px 16px #c5c5c5, -8px -8px 16px #ffffff;
   text-align: center;
+  font-family: "Poppins", sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2c2c2c;
+  font-weight: 600;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.input-group {
+  margin: 15px 0;
+  text-align: left;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.input-group label {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  outline: none;
+  background: #f3f3f3;
+  box-shadow: inset 3px 3px 6px #cfcfcf, inset -3px -3px 6px #ffffff;
+}
+
+.calc-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #4b7bec;
   color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 4px 4px 10px #b6b6b6;
 }
 
-.App-link {
-  color: #61dafb;
+.calc-btn:hover {
+  background: #3867d6;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.result-box {
+  margin-top: 20px;
+  padding: 12px;
+  background: #f0fff0;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2d6a4f;
+  box-shadow: inset 2px 2px 6px #cfcfcf, inset -2px -2px 6px #ffffff;
 }
